@@ -1,0 +1,28 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# PyInstaller 打包临时文件
+build/
+dist/
+*.spec
+
+# exe 需要上传，不排除
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 测试用临时文件
+*_伪装.png
+*_伪装.jpg
+*_伪装.jpeg
