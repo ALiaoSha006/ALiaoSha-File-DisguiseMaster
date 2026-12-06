@@ -4,6 +4,13 @@
 
 ## 功能
 
+ <p align="center">
+  <img src=".Screenshot/001.png" width="600">
+</p>
+ <p align="center">
+  <img src=".Screenshot/002.png" width="600">
+</p>
+
 - **合并伪装**：图片（封面）+ 一个或多个任意文件（ZIP（压缩文件格式）、视频、音频、图片、文档等）→ 一个图片文件，图片内容不变，后面附带 ZIP（压缩文件格式）数据。
 - **保留压缩包结构**：默认把加入的 ZIP 压缩包展开到外层，打开伪装图就能直接看到压缩包里的文件；取消勾选则保留原始压缩包本身。
 - **正常看图**：生成的 PNG / JPG（图片格式）可以直接用看图软件、浏览器打开。
@@ -60,3 +67,7 @@ python build.py
 ## 作者
 
 ALiaoSha
+
+ <p align="center">
+  <img src=".Screenshot/000.png" width="400">
+</p>
